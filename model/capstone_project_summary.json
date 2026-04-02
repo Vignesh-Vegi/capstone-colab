@@ -1,0 +1,20 @@
+{
+  "model_name": "eva02_small_patch14_224.mim_in22k",
+  "best_val_acc": 0.9997686256362796,
+  "test_acc": 0.9993830016967453,
+  "test_f1": 0.9993834774328245,
+  "num_classes": 4,
+  "dataset_size": 86437,
+  "train_size": 60505,
+  "val_size": 12966,
+  "test_size": 12966,
+  "img_size": 224,
+  "epochs_trained": 25,
+  "class_names": [
+    "Mild Dementia",
+    "Moderate Dementia",
+    "Non Demented",
+    "Very mild Dementia"
+  ],
+  "total_params": 21622660
+}

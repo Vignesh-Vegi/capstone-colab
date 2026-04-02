@@ -1,0 +1,11 @@
+FILE: OAS1_0005_MR1_mpr-2_132.jpg
+
+STATUS: SUCCESS
+PREDICTION: Non Demented
+CONFIDENCE: 89.5%
+
+INTERPRETATION:
+The model found Alzheimer-related patterns in this scan.
+
+NOTE:
+This heatmap is an AI explanation aid only, not a final medical diagnosis.
